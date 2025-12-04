@@ -1,0 +1,51 @@
+/* Definição de Cores da Identidade Visual */
+:root {
+    --primary-color: #99cb11; /* Roxo Fintech */
+    --secondary-color: #aa540e; /* Azul Moderno */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Personalizando a cor de fundo com gradiente */
+.bg-primary-custom {
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+}
+
+/* Estilo da Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    min-height: 80vh; /* Altura de 80% da tela */
+    padding-top: 60px; /* Espaço para a navbar fixa */
+}
+
+/* Ajuste nos ícones para usar a cor da marca */
+.text-primary-custom {
+    color: var(--primary-color);
+}
+
+/* Efeito Hover nos Cards */
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px); /* Sobe um pouco quando passa o mouse */
+}
+
+/* Controlando o tamanho da imagem principal */
+.hero-img {
+    /* Defina a largura máxima que você quer.
+       Tente valores como 300px, 400px ou 500px até achar o ideal. */
+    max-width: auto; 
+    
+    /* O height: auto garante que a imagem não fique "esmagada", 
+       mantendo a proporção correta */
+    height: 550px;
+    
+    /* Dica extra: Para centralizar a imagem se ela ficar menor que a coluna */
+    display: block;
+    margin: 0 auto; 
+}
